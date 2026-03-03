@@ -3,32 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmketqua.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -45,10 +53,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|solutionrelative:lab_08_studentms\\frmkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4CDE3B9E-5B7C-FD19-62FB-85984DB6BAA1}|lab_08_StudentMS\\lab_08_StudentMS.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08_studentms\\lab_08_studentms\\frmmonhoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,41 +82,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FrmMonHoc.cs",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.cs",
-              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmMonHoc.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.cs",
-              "RelativeToolTip": "lab_08_StudentMS\\FrmMonHoc.cs",
-              "ViewState": "AgIAAGUAAAAAAAAAAAAwwIsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T12:27:40.33Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "FrmKetQua.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKetQua.cs",
               "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs",
               "RelativeToolTip": "lab_08_StudentMS\\FrmKetQua.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAALUAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAwNAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-22T05:36:06.992Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmKetQua.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs",
-              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKetQua.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs [Design]",
-              "RelativeToolTip": "lab_08_StudentMS\\FrmKetQua.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T05:30:37.636Z",
-              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
@@ -122,14 +101,77 @@
               "RelativeDocumentMoniker": "lab_08_StudentMS\\Form1.cs",
               "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.cs",
               "RelativeToolTip": "lab_08_StudentMS\\Form1.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAuwDcAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-05T12:16:10.076Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "FrmKhoa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKhoa.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs [Design]",
+              "RelativeToolTip": "lab_08_StudentMS\\FrmKhoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:22:27.211Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmKhoa.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKhoa.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs",
+              "RelativeToolTip": "lab_08_StudentMS\\FrmKhoa.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAYwMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:43:37.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMonHoc.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmMonHoc.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.cs",
+              "RelativeToolTip": "lab_08_StudentMS\\FrmMonHoc.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAYwMMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:27:40.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmSinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmSinhVien.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.cs",
+              "RelativeToolTip": "lab_08_StudentMS\\FrmSinhVien.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAAwBEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T11:52:31.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.cs [Design]",
+              "RelativeToolTip": "lab_08_StudentMS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:14:36.318Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "FrmMonHoc.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmMonHoc.cs",
@@ -140,31 +182,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.cs",
-              "RelativeDocumentMoniker": "lab_08_StudentMS\\Form1.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.cs [Design]",
-              "RelativeToolTip": "lab_08_StudentMS\\Form1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T12:14:36.318Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FrmSinhVien.cs",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.cs",
-              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmSinhVien.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.cs",
-              "RelativeToolTip": "lab_08_StudentMS\\FrmSinhVien.cs",
-              "ViewState": "AgIAAIkAAAAAAAAAAAAIwK8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T11:52:31.561Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "FrmKetQua.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs",
+              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKetQua.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKetQua.cs [Design]",
+              "RelativeToolTip": "lab_08_StudentMS\\FrmKetQua.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T05:30:37.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "FrmSinhVien.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmSinhVien.cs",
@@ -175,7 +204,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "db.sql",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\db.sql",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\db.sql",
@@ -186,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Program.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\Program.cs",
@@ -198,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\Form1.Designer.cs",
@@ -206,22 +235,12 @@
               "RelativeToolTip": "lab_08_StudentMS\\Form1.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T12:04:11.259Z"
+              "WhenOpened": "2026-02-05T12:04:11.259Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FrmKhoa.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs",
-              "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKhoa.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.cs [Design]",
-              "RelativeToolTip": "lab_08_StudentMS\\FrmKhoa.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T12:22:27.211Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "FrmMonHoc.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmMonHoc.Designer.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmMonHoc.Designer.cs",
@@ -233,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "FrmKhoa.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmKhoa.Designer.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmKhoa.Designer.cs",
@@ -241,11 +260,12 @@
               "RelativeToolTip": "lab_08_StudentMS\\FrmKhoa.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-05T12:25:09.289Z"
+              "WhenOpened": "2026-02-05T12:25:09.289Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "FrmSinhVien.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08_StudentMS\\lab_08_StudentMS\\FrmSinhVien.Designer.cs",
               "RelativeDocumentMoniker": "lab_08_StudentMS\\FrmSinhVien.Designer.cs",

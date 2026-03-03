@@ -149,18 +149,18 @@ namespace Lab_01_ex3
 
         // Find Student by name (student / null)
 
-        public static void Main(string[] args)
-        {
-            int n;
-            Console.Write("Nhap vao so luong SV:");
-            n = int.Parse(Console.ReadLine());
+        //public static void Main(string[] args)
+        //{
+        //    int n;
+        //    Console.Write("Nhap vao so luong SV:");
+        //    n = int.Parse(Console.ReadLine());
 
-            // Gọi phương thức
-            var DSSV = InputStudentList(n);
-            DisplayStudentList(DSSV);
+        //    // Gọi phương thức
+        //    var DSSV = InputStudentList(n);
+        //    DisplayStudentList(DSSV);
 
-            Console.ReadLine();
-        }
+        //    Console.ReadLine();
+        //}
     }
 
 

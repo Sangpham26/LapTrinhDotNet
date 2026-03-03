@@ -1,18 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\",
+  "WorkspaceRootPath": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|c:\\users\\sang\\onedrive\\desktop\\lab_05_listbox\\lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_05_listbox\\lab_05_listbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\lab_05_listbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_05_listbox\\lab_05_listbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|c:\\users\\sang\\onedrive\\desktop\\lab_05_listbox\\lab_05_listbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_05_listbox\\lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7539266-A07E-2E8E-0339-9A52F91180A3}|Lab_05_ListBox\\Lab_05_ListBox.csproj|solutionrelative:lab_05_listbox\\frmthaotacso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,10 +39,34 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab_05_ListBox\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Form1.cs*",
+              "RelativeToolTip": "Lab_05_ListBox\\Form1.cs*",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAYwMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:33:02.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab_05_ListBox\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Form1.cs [Design]",
+              "RelativeToolTip": "Lab_05_ListBox\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T06:42:31.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "frmThaotacso.cs",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
               "RelativeDocumentMoniker": "Lab_05_ListBox\\frmThaotacso.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
               "RelativeToolTip": "Lab_05_ListBox\\frmThaotacso.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -45,21 +77,21 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Program.cs",
               "RelativeDocumentMoniker": "Lab_05_ListBox\\Program.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\Program.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\Program.cs",
               "RelativeToolTip": "Lab_05_ListBox\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-22T11:18:14.901Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "frmThaotacso.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs",
               "RelativeDocumentMoniker": "Lab_05_ListBox\\frmThaotacso.cs",
-              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs [Design]",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\Lab_05_ListBox\\Lab_05_ListBox\\frmThaotacso.cs [Design]",
               "RelativeToolTip": "Lab_05_ListBox\\frmThaotacso.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-22T11:17:53.478Z"

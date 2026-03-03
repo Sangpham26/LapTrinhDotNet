@@ -66,3 +66,4 @@ C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_08_Studen
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_08_StudentMS\lab_08_StudentMS\obj\Debug\net10.0-windows\lab_08_StudentMS.FrmKhoa.resources
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_08_StudentMS\lab_08_StudentMS\obj\Debug\net10.0-windows\lab_08_StudentMS.FrmMonHoc.resources
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_08_StudentMS\lab_08_StudentMS\obj\Debug\net10.0-windows\lab_08_StudentMS.FrmKetQua.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_08_StudentMS\lab_08_StudentMS\obj\Debug\net10.0-windows\lab_08_StudentMS.sourcelink.json

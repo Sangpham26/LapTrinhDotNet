@@ -15,3 +15,4 @@ C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_03\lab_03
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_03\lab_03\obj\Debug\net10.0-windows\ref\lab_03.dll
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_03\lab_03\obj\Debug\net10.0-windows\lab_03.FormBoiSo.resources
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_03\lab_03\obj\Debug\net10.0-windows\lab_03.FormSuperCalculater.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_03\lab_03\obj\Debug\net10.0-windows\lab_03.sourcelink.json

@@ -27,3 +27,4 @@ C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab-02\obj\De
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab-02\obj\Debug\net8.0\Lab-02.pdb
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab-02\obj\Debug\net8.0\Lab-02.genruntimeconfig.cache
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab-02\obj\Debug\net8.0\ref\Lab-02.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab-02\obj\Debug\net8.0\Lab-02.sourcelink.json

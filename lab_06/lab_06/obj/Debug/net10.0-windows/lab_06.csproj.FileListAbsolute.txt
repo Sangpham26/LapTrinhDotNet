@@ -15,3 +15,4 @@ C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.genruntimeconfig.cache
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\ref\lab_06.dll
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.Properties.Resources.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.sourcelink.json

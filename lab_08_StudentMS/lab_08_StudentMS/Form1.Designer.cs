@@ -90,7 +90,7 @@
             Controls.Add(toolStrip1);
             IsMdiContainer = true;
             Name = "Form1";
-            Text = "Form1";
+            Text = "Phần mềm quản lý";
             toolStrip1.ResumeLayout(false);
             toolStrip1.PerformLayout();
             ResumeLayout(false);

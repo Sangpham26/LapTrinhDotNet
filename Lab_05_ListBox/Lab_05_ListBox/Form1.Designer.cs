@@ -141,9 +141,9 @@
             label6.AutoSize = true;
             label6.Location = new Point(248, 124);
             label6.Name = "label6";
-            label6.Size = new Size(50, 15);
+            label6.Size = new Size(56, 15);
             label6.TabIndex = 10;
-            label6.Text = "80.000 d";
+            label6.Text = "100.000 d";
             // 
             // label5
             // 
@@ -152,16 +152,16 @@
             label5.Name = "label5";
             label5.Size = new Size(56, 15);
             label5.TabIndex = 9;
-            label5.Text = "250.000 d";
+            label5.Text = "200.000 d";
             // 
             // label4
             // 
             label4.AutoSize = true;
             label4.Location = new Point(242, 76);
             label4.Name = "label4";
-            label4.Size = new Size(56, 15);
+            label4.Size = new Size(65, 15);
             label4.TabIndex = 8;
-            label4.Text = "500.000 d";
+            label4.Text = "1.200.000 d";
             // 
             // label3
             // 
@@ -170,7 +170,7 @@
             label3.Name = "label3";
             label3.Size = new Size(56, 15);
             label3.TabIndex = 7;
-            label3.Text = "100.000 d";
+            label3.Text = "150.000 d";
             // 
             // numericUpDown1
             // 

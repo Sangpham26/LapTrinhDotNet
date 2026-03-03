@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\formsupercalculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\formsupercalculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\formsupercalculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\formsupercalculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\formsupercalculater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\formboiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\formboiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\formboiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\formboiso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_03\\lab_03\\formboiso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD15AA3-944B-8735-7ED8-6217F727426F}|lab_03\\lab_03.csproj|solutionrelative:lab_03\\formboiso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,24 +34,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "FormBoiSo.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.cs",
+              "RelativeDocumentMoniker": "lab_03\\FormBoiSo.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.cs",
+              "RelativeToolTip": "lab_03\\FormBoiSo.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAYwGoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:30:37.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormBoiSo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.cs",
+              "RelativeDocumentMoniker": "lab_03\\FormBoiSo.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.cs [Design]",
+              "RelativeToolTip": "lab_03\\FormBoiSo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T06:38:07.194Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "FormSuperCalculater.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormSuperCalculater.cs",
               "RelativeDocumentMoniker": "lab_03\\FormSuperCalculater.cs",
               "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormSuperCalculater.cs",
               "RelativeToolTip": "lab_03\\FormSuperCalculater.cs",
-              "ViewState": "AgIAAIoAAAAAAAAAAAAwwJUAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAuwG4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-15T13:06:58.757Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "FormSuperCalculater.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormSuperCalculater.cs",
               "RelativeDocumentMoniker": "lab_03\\FormSuperCalculater.cs",
@@ -51,15 +92,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\Program.cs",
               "RelativeDocumentMoniker": "lab_03\\Program.cs",
               "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\Program.cs",
               "RelativeToolTip": "lab_03\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-15T12:30:35.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormBoiSo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.Designer.cs",
+              "RelativeDocumentMoniker": "lab_03\\FormBoiSo.Designer.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_03\\lab_03\\FormBoiSo.Designer.cs",
+              "RelativeToolTip": "lab_03\\FormBoiSo.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T06:38:08.13Z",
               "EditorCaption": ""
             }
           ]

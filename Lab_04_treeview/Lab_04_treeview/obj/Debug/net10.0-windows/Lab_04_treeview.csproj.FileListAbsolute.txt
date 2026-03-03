@@ -15,3 +15,4 @@ C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treevi
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.pdb
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.genruntimeconfig.cache
 C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\ref\Lab_04_treeview.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.sourcelink.json

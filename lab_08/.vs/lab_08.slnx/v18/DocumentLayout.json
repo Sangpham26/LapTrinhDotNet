@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08\\lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|solutionrelative:lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08\\lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|solutionrelative:lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4770832B-88A7-4115-BE1E-35F2A6A8DF0A}|lab_08\\lab_08.csproj|C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4770832B-88A7-4115-BE1E-35F2A6A8DF0A}|lab_08\\lab_08.csproj|solutionrelative:lab_08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|c:\\users\\sang\\onedrive\\desktop\\laptrinh.net-main\\laptrinh.net-main\\lab_08\\lab_08\\database.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{621E264D-B4B3-F3E7-0547-FBB612FABDDC}|lab_08\\lab_08.csproj|solutionrelative:lab_08\\database.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs",
+              "RelativeDocumentMoniker": "lab_08\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs",
+              "RelativeToolTip": "lab_08\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:00:00.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs",
+              "RelativeDocumentMoniker": "lab_08\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs [Design]",
+              "RelativeToolTip": "lab_08\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:49:36.726Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "database.sql",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\database.sql",
+              "RelativeDocumentMoniker": "lab_08\\database.sql",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\database.sql",
+              "RelativeToolTip": "lab_08\\database.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-29T12:34:20.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs",
+              "RelativeDocumentMoniker": "lab_08\\Form1.cs",
+              "ToolTip": "C:\\Users\\Sang\\OneDrive\\Desktop\\LapTrinh.Net-main\\LapTrinh.Net-main\\lab_08\\lab_08\\Form1.cs [Design]",
+              "RelativeToolTip": "lab_08\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:33:29.455Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

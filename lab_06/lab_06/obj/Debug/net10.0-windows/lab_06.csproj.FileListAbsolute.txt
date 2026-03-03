@@ -1,0 +1,17 @@
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\bin\Debug\net10.0-windows\lab_06.exe
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\bin\Debug\net10.0-windows\lab_06.deps.json
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\bin\Debug\net10.0-windows\lab_06.runtimeconfig.json
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\bin\Debug\net10.0-windows\lab_06.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\bin\Debug\net10.0-windows\lab_06.pdb
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.Form1.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.csproj.GenerateResource.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.AssemblyInfoInputs.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.AssemblyInfo.cs
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.csproj.CoreCompileInputs.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\refint\lab_06.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.pdb
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.genruntimeconfig.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\ref\lab_06.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\lab_06\lab_06\obj\Debug\net10.0-windows\lab_06.Properties.Resources.resources

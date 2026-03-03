@@ -1,0 +1,34 @@
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.exe
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.deps.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.runtimeconfig.json
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.Form1.resources
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.csproj.GenerateResource.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.AssemblyInfoInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.AssemblyInfo.cs
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.csproj.CoreCompileInputs.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\refint\Lab_05_ListBox.dll
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.pdb
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.genruntimeconfig.cache
+D:\Hoc Tap\LapTrinh.Net\All_of_lap\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\ref\Lab_05_ListBox.dll
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.Form1.resources
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.AssemblyInfo.cs
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.dll
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\refint\Lab_05_ListBox.dll
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.pdb
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.exe
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.deps.json
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.runtimeconfig.json
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.dll
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\bin\Debug\net8.0-windows\Lab_05_ListBox.pdb
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.genruntimeconfig.cache
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\ref\Lab_05_ListBox.dll
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.frmThaotacso.resources
+C:\Users\PC\Downloads\Lab_05_ListBox\Lab_05_ListBox\obj\Debug\net8.0-windows\Lab_05_ListBox.Properties.Resources.resources

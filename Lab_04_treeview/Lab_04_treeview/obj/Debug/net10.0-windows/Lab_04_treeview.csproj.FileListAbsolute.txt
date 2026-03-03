@@ -1,0 +1,17 @@
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\bin\Debug\net10.0-windows\Lab_04_treeview.exe
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\bin\Debug\net10.0-windows\Lab_04_treeview.deps.json
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\bin\Debug\net10.0-windows\Lab_04_treeview.runtimeconfig.json
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\bin\Debug\net10.0-windows\Lab_04_treeview.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\bin\Debug\net10.0-windows\Lab_04_treeview.pdb
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.Form1.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.Properties.Resources.resources
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.csproj.GenerateResource.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.AssemblyInfoInputs.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.AssemblyInfo.cs
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.csproj.CoreCompileInputs.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\refint\Lab_04_treeview.dll
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.pdb
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\Lab_04_treeview.genruntimeconfig.cache
+C:\Users\Sang\OneDrive\Desktop\LapTrinh.Net-main\LapTrinh.Net-main\Lab_04_treeview\Lab_04_treeview\obj\Debug\net10.0-windows\ref\Lab_04_treeview.dll
